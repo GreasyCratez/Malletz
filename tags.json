@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "malletz",
+  "kind": "instrument",
+  "style": "physical-modeling",
+  "family": "Synth",
+  "tags": [
+    "marimba",
+    "vibraphone",
+    "bells",
+    "percussion",
+    "mpe",
+    "pluck",
+    "arpeggiator",
+    "lo-fi"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

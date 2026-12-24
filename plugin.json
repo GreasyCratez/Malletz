@@ -1,0 +1,19 @@
+{
+  "name": "Malletz",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.1.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Mltz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "supportsMPE": true,
+  "file32": "VST/malletz-arm32.so",
+  "file64": "VST/malletz-arm64.so",
+  "description": "Mallet synthesizer: marimba, xylophone, vibraphone, balafon, kalimba, steel pan, glass and more, fifteen kinds of bar worked out as vibrating bars, not samples, with a Morph between any two. Choose the mallet, where it lands, the tuned tubes, buzzing membranes, a motor and a bow. Hold a key for real rolls (press harder, roll faster), and let Weave play interlocking patterns for two players. Playable bars on the screen, MPE, six tunings, halo pad, lo-fi, echo and room.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
